@@ -1,1 +1,121 @@
-{}
+{
+ "m4a1": [
+  {
+   "file": "m4a1-1.jpg",
+   "w": 1200,
+   "h": 957,
+   "caption": "A US soldier on patrol in Mosul, Iraq, with an M4 fitted with an optical sight.",
+   "credit": "Staff Sergeant James Harper Jr., United States Air Force",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Colt_M4_MWS_Carbine_Iraq.jpg"
+  },
+  {
+   "file": "m4a1-2.jpg",
+   "w": 1200,
+   "h": 652,
+   "caption": "An M4 carbine laid out with its accessories, including sights, rails and a grenade launcher.",
+   "credit": "Author not stated",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:M4w-att.jpg"
+  }
+ ],
+ "ak47": [
+  {
+   "file": "ak47-1.jpg",
+   "w": 1200,
+   "h": 787,
+   "caption": "An AKMS above an AK-47.",
+   "credit": "Author not stated",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:AKMS_and_AK-47_DD-ST-85-01270.jpg"
+  }
+ ],
+ "aug": [
+  {
+   "file": "aug-1.jpg",
+   "w": 1200,
+   "h": 900,
+   "caption": "The front half of a Steyr AUG A1, with a grenade launcher attached.",
+   "credit": "MoserB",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Steyr_AUG_A1_and_AG-C.jpg"
+  }
+ ],
+ "m1911": [
+  {
+   "file": "m1911-1.jpg",
+   "w": 959,
+   "h": 1200,
+   "caption": "Government-issue M1911 and M1911A1 pistols compared.",
+   "credit": "Dkamm at English Wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:M1911_and_M1911A1_pistols.JPG"
+  }
+ ],
+ "glock-17": [
+  {
+   "file": "glock-17-2.jpg",
+   "w": 1200,
+   "h": 824,
+   "caption": "A second-generation Glock 17.",
+   "credit": "Hrd10",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Glock_17_2nd_Gen.jpg"
+  }
+ ],
+ "mp5": [
+  {
+   "file": "mp5-1.jpg",
+   "w": 1200,
+   "h": 528,
+   "caption": "MP5A3 with its retractable stock, built in 1976.",
+   "credit": "Dybdal / Mattes",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MP5.jpg"
+  }
+ ],
+ "uzi": [
+  {
+   "file": "uzi-1.jpg",
+   "w": 1200,
+   "h": 740,
+   "caption": "Uzi submachine gun.",
+   "credit": "Uziel Galishto",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Uzi_of_the_israeli_armed_forces.jpg"
+  }
+ ],
+ "mg42": [
+  {
+   "file": "mg42-2.jpg",
+   "w": 792,
+   "h": 506,
+   "caption": "A German paratrooper with an MG 42 in Normandy, 1944.",
+   "credit": "Toni Schneiders, Bundesarchiv",
+   "license": "CC BY-SA 3.0 de",
+   "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-587-2253-17,_Normandie,_Fallschirmj%C3%A4ger_mit_MG_42.jpg"
+  }
+ ],
+ "tiger-i": [
+  {
+   "file": "tiger-i-2.jpg",
+   "w": 900,
+   "h": 592,
+   "caption": "A captured Tiger near Tunis, 1943.",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:TigerITankTunis.jpg"
+  }
+ ],
+ "iowa-class": [
+  {
+   "file": "iowa-class-2.jpg",
+   "w": 740,
+   "h": 496,
+   "caption": "USS New Jersey bombarding targets near Tuy Hoa, Vietnam, March 1969.",
+   "credit": "Photographed by PH2 Monty L. Tipton.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USS_New_Jersey.jpg"
+  }
+ ]
+}
