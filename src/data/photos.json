@@ -28,6 +28,15 @@
    "credit": "Author not stated",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:AKMS_and_AK-47_DD-ST-85-01270.jpg"
+  },
+  {
+   "file": "ak47-2.jpg",
+   "w": 1200,
+   "h": 381,
+   "caption": "Diagram of the working parts, based on the Chinese Type 56.",
+   "credit": "KVDP",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Chinese_type_56_AK47.jpg"
   }
  ],
  "aug": [
@@ -39,6 +48,15 @@
    "credit": "MoserB",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Steyr_AUG_A1_and_AG-C.jpg"
+  },
+  {
+   "file": "aug-2.jpg",
+   "w": 1200,
+   "h": 800,
+   "caption": "Austrian soldiers with the StG 77 on exercise in Germany.",
+   "credit": "7th Army Joint Multinational Training Command from Grafenwoehr, Germany",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Austrian_forces_at_Combined_Resolve_II_(14236023945).jpg"
   }
  ],
  "m1911": [
@@ -50,9 +68,27 @@
    "credit": "Dkamm at English Wikipedia",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:M1911_and_M1911A1_pistols.JPG"
+  },
+  {
+   "file": "m1911-2.jpg",
+   "w": 1200,
+   "h": 705,
+   "caption": "A Springfield-made M1911-A1, dismantled.",
+   "credit": "Jan Hrdonka",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:COLT_M1911A1_fieldstrip_noBG_2.jpg"
   }
  ],
  "glock-17": [
+  {
+   "file": "glock-17-1.jpg",
+   "w": 1200,
+   "h": 861,
+   "caption": "Glock 17 Gen4, as issued to British forces from 2013.",
+   "credit": "Steve Dock",
+   "license": "OGL v1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GLOCK_17_Gen_4_Pistol_MOD_45160305_(cropped).jpg"
+  },
   {
    "file": "glock-17-2.jpg",
    "w": 1200,
@@ -61,6 +97,26 @@
    "credit": "Hrd10",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:Glock_17_2nd_Gen.jpg"
+  }
+ ],
+ "luger-p08": [
+  {
+   "file": "luger-p08-1.jpg",
+   "w": 1200,
+   "h": 800,
+   "caption": "Luger P08 of the German Army.",
+   "credit": "Rama",
+   "license": "CC BY-SA 2.0 fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Luger_IMG_6768-retouched.jpg"
+  },
+  {
+   "file": "luger-p08-2.jpg",
+   "w": 960,
+   "h": 620,
+   "caption": "The Navy model of 1904, with its longer barrel.",
+   "credit": "Hmaag",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Luger_04_Marinepistole.JPG"
   }
  ],
  "mp5": [
@@ -72,6 +128,15 @@
    "credit": "Dybdal / Mattes",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:MP5.jpg"
+  },
+  {
+   "file": "mp5-2.jpg",
+   "w": 1200,
+   "h": 800,
+   "caption": "US Marines training with the MP5.",
+   "credit": "Lance Corpoal Daniel R. Lowndes",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:MP5-USMC-2Men.jpg"
   }
  ],
  "uzi": [
@@ -83,9 +148,27 @@
    "credit": "Uziel Galishto",
    "license": "CC BY-SA 3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Uzi_of_the_israeli_armed_forces.jpg"
+  },
+  {
+   "file": "uzi-2.jpg",
+   "w": 811,
+   "h": 1200,
+   "caption": "Uziel Gal, who designed the weapon.",
+   "credit": "Fritz Cohen",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Uzi_Gal.jpg"
   }
  ],
  "mg42": [
+  {
+   "file": "mg42-1.jpg",
+   "w": 1200,
+   "h": 798,
+   "caption": "An MG 42 (top) displayed on its bipod.",
+   "credit": "Phanatic",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:MG42-1.jpg"
+  },
   {
    "file": "mg42-2.jpg",
    "w": 792,
@@ -96,7 +179,116 @@
    "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-587-2253-17,_Normandie,_Fallschirmj%C3%A4ger_mit_MG_42.jpg"
   }
  ],
+ "m2-browning": [
+  {
+   "file": "m2-browning-1.jpg",
+   "w": 1200,
+   "h": 561,
+   "caption": "M2 with the quick-change barrel kit that became the M2A1.",
+   "credit": "Photo Courtesy of PEO Soldier",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:PEO_M2E2-QCB_HMG.jpg"
+  },
+  {
+   "file": "m2-browning-2.jpg",
+   "w": 1200,
+   "h": 946,
+   "caption": "An M2 in Normandy, summer 1944.",
+   "credit": "Conseil Régional de Basse-Normandie / US National Archives",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Browning_M2HB_Normandy.jpg"
+  }
+ ],
+ "svd": [
+  {
+   "file": "svd-1.jpg",
+   "w": 1200,
+   "h": 483,
+   "caption": "SVD with wooden furniture and skeleton stock.",
+   "credit": "Hokos",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:SVD_Dragunov.jpg"
+  },
+  {
+   "file": "svd-2.jpg",
+   "w": 1200,
+   "h": 800,
+   "caption": "A US Marine aiming a Dragunov during training in the desert.",
+   "credit": "Cpl. Albert F. Hunt",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USMC_Dragunov_Instruction.JPG"
+  }
+ ],
+ "barrett-m82": [
+  {
+   "file": "barrett-m82-1.jpg",
+   "w": 1200,
+   "h": 487,
+   "caption": "Barrett M82A1 in Israeli service.",
+   "credit": "MathKnight and Zachi Evenor",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Barrett-M82A1-Independence-Day-2017-IZE-048-white.jpg"
+  },
+  {
+   "file": "barrett-m82-2.jpg",
+   "w": 1200,
+   "h": 758,
+   "caption": "A US Marine scout sniper with the M82A3 at Camp Fuji, Japan.",
+   "credit": "Lance Corporal Kevin Knallay of the USMC",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USMC_Barrett_M82A3.jpg"
+  }
+ ],
+ "remington-870": [
+  {
+   "file": "remington-870-1.jpg",
+   "w": 1200,
+   "h": 229,
+   "caption": "Remington 870.",
+   "credit": "Burnyburnout",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Remington_870_Wmaster.jpg"
+  },
+  {
+   "file": "remington-870-2.jpg",
+   "w": 960,
+   "h": 1120,
+   "caption": "A US Air Force Reserve sergeant with a Remington 870.",
+   "credit": "SRA James Harper, USAF",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:USAF_870_Shotgun.JPEG"
+  }
+ ],
+ "m1-abrams": [
+  {
+   "file": "m1-abrams-1.jpg",
+   "w": 1200,
+   "h": 675,
+   "caption": "M1A2 SEPv3 of the 1st Cavalry Division training in Poland, 2024.",
+   "credit": "Spc. Kali Ecton",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg"
+  },
+  {
+   "file": "m1-abrams-2.jpg",
+   "w": 1200,
+   "h": 800,
+   "caption": "M1A1s of the 3rd Armored Division during Operation Desert Storm, 1991.",
+   "credit": "PHC D. W. HOLMES II, US Navy",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Abrams_in_formation.jpg"
+  }
+ ],
  "tiger-i": [
+  {
+   "file": "tiger-i-1.jpg",
+   "w": 1200,
+   "h": 819,
+   "caption": "Tiger 131, captured in Tunisia in 1943 and kept in running order at Bovington, England.",
+   "credit": "Simon Q from United Kingdom",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tiger_131_(7527948486).jpg"
+  },
   {
    "file": "tiger-i-2.jpg",
    "w": 900,
@@ -107,7 +299,147 @@
    "source": "https://commons.wikimedia.org/wiki/File:TigerITankTunis.jpg"
   }
  ],
+ "t-34-85": [
+  {
+   "file": "t-34-85-1.jpg",
+   "w": 960,
+   "h": 573,
+   "caption": "T-34-85 at the Yad La-Shiryon museum, Latrun, Israel.",
+   "credit": "Bukvoed",
+   "license": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:T-34-85-latrun-1.jpg"
+  },
+  {
+   "file": "t-34-85-2.jpg",
+   "w": 1200,
+   "h": 792,
+   "caption": "T-34s of the 1942 model leaving for the front from the Sverdlovsk region.",
+   "credit": "V. Kaushanov / RIA Novosti archive",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RIAN_archive_1274_Tanks_going_to_the_front.jpg"
+  }
+ ],
+ "spitfire": [
+  {
+   "file": "spitfire-1.jpg",
+   "w": 1200,
+   "h": 846,
+   "caption": "Spitfire Mk VB of No. 222 Squadron RAF, 1942.",
+   "credit": "RAF",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Spitfire_VB_222_Sqn_RAF_in_flight_1942.jpg"
+  },
+  {
+   "file": "spitfire-2.jpg",
+   "w": 1200,
+   "h": 801,
+   "caption": "The open cockpit of Spitfire AR614, a restored Mk V.",
+   "credit": "LynnGarrison9281",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spitfire_AR614_Paul_Allen_Collection.jpg"
+  }
+ ],
+ "f16": [
+  {
+   "file": "f16-1.jpg",
+   "w": 1200,
+   "h": 830,
+   "caption": "An F-16 Block 40 after refuelling in the air.",
+   "credit": "Master Sgt. Andy Dunaway",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg"
+  },
+  {
+   "file": "f16-2.jpg",
+   "w": 1200,
+   "h": 857,
+   "caption": "An F-16CJ taking off from Incirlik, Turkey.",
+   "credit": "Staff Sergeant Jason Gamble",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:F-16_CJ_Fighting_Falcon.jpg"
+  }
+ ],
+ "a10": [
+  {
+   "file": "a10-1.jpg",
+   "w": 1200,
+   "h": 782,
+   "caption": "An A-10 surrounded by gun smoke as it fires its cannon.",
+   "credit": "A1C JONATHAN SNYDER",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A-10_Thunderbolt_II_Gun_Run.JPEG"
+  },
+  {
+   "file": "a10-2.jpg",
+   "w": 1200,
+   "h": 815,
+   "caption": "An A-10 of the 74th Fighter Squadron after refuelling.",
+   "credit": "Master Sgt. William Greer, U.S. Air Force",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Fairchild_Republic_A-10_Thunderbolt_II_-_32156159151.jpg"
+  }
+ ],
+ "ah64": [
+  {
+   "file": "ah64-1.jpg",
+   "w": 1200,
+   "h": 884,
+   "caption": "AH-64D Apache Longbow over Iraq.",
+   "credit": "Tech. Sgt. Andy Dunaway, US Army",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:AH-64D_Apache_Longbow.jpg"
+  },
+  {
+   "file": "ah64-2.jpg",
+   "w": 1200,
+   "h": 900,
+   "caption": "Cockpit and cannon of an AH-64.",
+   "credit": "DiverAndy1",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:AH-64_Apache_Cockpit.jpg"
+  }
+ ],
+ "mi24": [
+  {
+   "file": "mi24-1.jpg",
+   "w": 960,
+   "h": 638,
+   "caption": "Mi-24P of the Russian Air Force.",
+   "credit": "Igor Dvurekov",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Mil_Mi-24P_Dvurekov-4.jpg"
+  }
+ ],
+ "m777": [
+  {
+   "file": "m777-1.jpg",
+   "w": 1200,
+   "h": 674,
+   "caption": "M777 of the 10th Mountain Division in Logar Province, Afghanistan.",
+   "credit": "Jonathan Mallard",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M777_Light_Towed_Howitzer_1.jpg"
+  },
+  {
+   "file": "m777-2.jpg",
+   "w": 500,
+   "h": 333,
+   "caption": "Soldiers hooking an M777 beneath a CH-47 Chinook in Afghanistan.",
+   "credit": "CJTF-101 Public Affairs Office",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:CH-47_Slingloads_M777_at_COP_Wilderness.jpg"
+  }
+ ],
  "iowa-class": [
+  {
+   "file": "iowa-class-1.jpg",
+   "w": 942,
+   "h": 1200,
+   "caption": "USS Iowa firing her 16-inch guns to starboard.",
+   "credit": "PH1 Jeff Hilton",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:BB61_USS_Iowa_BB61_broadside_USN.jpg"
+  },
   {
    "file": "iowa-class-2.jpg",
    "w": 740,
@@ -116,6 +448,17 @@
    "credit": "Photographed by PH2 Monty L. Tipton.",
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:USS_New_Jersey.jpg"
+  }
+ ],
+ "type-vii-uboat": [
+  {
+   "file": "type-vii-uboat-1.jpg",
+   "w": 960,
+   "h": 553,
+   "caption": "U-995, preserved at Laboe near Kiel.",
+   "credit": "Darkone / Georgfotoart",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:U995_2004_1_b.jpg"
   }
  ]
 }
