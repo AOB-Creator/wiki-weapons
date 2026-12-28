@@ -1,0 +1,13 @@
+{
+  "name": "wiki-weapons",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An illustrated reference of firearms, vehicles, aircraft and ships",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node tools/serve.mjs",
+    "test": "node build.mjs && node --test tools/check.test.mjs"
+  }
+}
